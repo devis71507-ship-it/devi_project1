@@ -30,3 +30,14 @@ button {
 button:hover {
     background: #ff6b81;
 }
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #111;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
