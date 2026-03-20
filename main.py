@@ -11,9 +11,9 @@ except:
     alarm_available = False
 
 # Password settings
-PASSWORD = "devi2407"
+PASSWORD = "1234"
 attempts = 0
-MAX_ATTEMPTS = 2
+MAX_ATTEMPTS = 3
 
 # Simulated locations
 locations = [
