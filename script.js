@@ -4,20 +4,22 @@ let MAX_ATTEMPTS = 3;
 
 let locations = ["Chennai", "Mumbai", "Delhi", "Bangalore"];
 
+// 📍 Random Location
 function getLocation() {
     return locations[Math.floor(Math.random() * locations.length)];
 }
 
+// 🔊 Beep Sound (10 times)
 function playAlarm() {
-    let audio = new Audio("https://www.soundjay.com/button/beep-07.wav");
-
     for (let i = 0; i < 10; i++) {
         setTimeout(() => {
+            let audio = new Audio("https://www.soundjay.com/button/beep-07.wav");
             audio.play();
-        }, i * 600);
+        }, i * 600); // gap between beeps
     }
 }
 
+// 🔐 Password Check
 function checkPassword() {
     let input = document.getElementById("password").value;
     let message = document.getElementById("message");
@@ -32,7 +34,7 @@ function checkPassword() {
         message.style.color = "red";
 
         if (attempts >= MAX_ATTEMPTS) {
-            playAlarm();
+            playAlarm(); // 🔊 Alarm
             alert("🚨 Intruder Detected!\nLocation: " + getLocation());
         }
     }
